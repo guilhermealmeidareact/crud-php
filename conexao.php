@@ -1,9 +1,9 @@
 <?php
 
-$host   = "localhost";  
-$usuario = "root";      
-$senha   = "";          
-$banco   = "crud_php";  
+$host   = "sql202.infinityfree.com";  
+$usuario = "if0_42075449";      
+$senha   = "Gui7174A";          
+$banco   = "if0_42075449_crud_php";  
 
 $conn = new mysqli($host, $usuario, $senha, $banco);
 
